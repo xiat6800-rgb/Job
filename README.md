@@ -37,6 +37,7 @@ Folders appear as the corresponding weeks are completed.
 ├── requirements.md        Job posting archive (Japanese original + translation) and week mapping
 ├── README.md              This file — English, the entry point for reviewers
 ├── Go工程/                Go module (go.mod, cmd/, internal/)
+├── 职业路线/               Career-path planning documents (Chinese): 21-week job-mapped route plan, Go study plan, book list, 300-word daily journal template
 ├── docs/                  Architecture, threat model, security assessment, SLO, reports, cheat sheets
 ├── adr/                   Architecture Decision Records
 ├── .github/               Issue templates and CI/CD workflows (from W17)
@@ -46,6 +47,7 @@ Folders appear as the corresponding weeks are completed.
 
 ## Status
 
+- **2026-12-25** — `职业路线/` planning documents added (route plan, Go study plan, book list, journal template).
 - **2026-12-25** — W01: Go module initialized under `Go工程/`.
 - **2026-12-24** — W00: repository skeleton created (README, requirements archive, docs/ and adr/ placeholders, issue templates, .gitignore).
 

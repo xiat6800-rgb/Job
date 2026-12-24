@@ -4,6 +4,7 @@ Evidence documents produced along the 21-week plan. Each file is written in Engl
 
 | File | Week | Requirement | Content |
 |------|------|-------------|---------|
+| `conventions.md` | W00 | — | Environment and naming conventions reused by W10–W17 |
 | `diagnostics-cheatsheet.md` | W04 | MUST-3 | 30 diagnostic commands, one line each |
 | `network-path.md` | W05 | MUST-3 | Client → DNS → LB → Go service diagram + TLS troubleshooting record |
 | `middleware-choice.md` | W06 | MUST-3 | Cache vs queue trade-offs, idempotency design |

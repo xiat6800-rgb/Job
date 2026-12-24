@@ -1,7 +1,7 @@
 # Software Engineer Portfolio — GMO Flatt Security
 
 This repository is my application portfolio for the **Software Engineer** position at **GMO Flatt Security**.
-It is built around one evolving Go service (the capstone) and a 21-week plan (2026-11-23 → 2027-04-18) in which every task is mapped to a requirement from the job posting.
+It is built around one evolving Go service (the capstone) and a 21-week plan (2026-12-25 → 2027-05-20, 14h/week) in which every task is mapped to a requirement from the job posting.
 
 The full job posting (Japanese original, Chinese translation, and week mapping) is archived in [`requirements.md`](requirements.md).
 
